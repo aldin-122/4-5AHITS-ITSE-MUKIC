@@ -12,6 +12,6 @@ title: "Berichte - Aldin Mukic"
 
 {% for b in alle -%}
 {%- if b.url contains "://" %}{% assign link = b.url %}{% else %}{% assign link = b.url | relative_url %}{% endif -%}
-- {{ b.datum | date: "%Y-%m-%d" }} - [{{ b.title }}]({{ link }}){% if b.hinweis %} ({{ b.hinweis }}){% endif %}
+- {{ b.datum | date: "%Y-%m-%d" }} - [{{ b.title }}]({{ link }})
 {% endfor %}
 {% endfor %}
